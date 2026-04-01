@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejas — Student Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-name">T.</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">T<span>ejas</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#hero" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#skills" class="mobile-link">Skills</a></li>
+            <li><a href="#projects" class="mobile-link">Projects</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-bg-glow-2"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-greeting">Welcome to my portfolio</div>
+                    <h1 class="hero-name">
+                        I'm <span class="accent">Tejas</span>
+                    </h1>
+                    <div class="hero-tagline">
+                        <span>Student</span>
+                        <span class="dot"></span>
+                        <span>Creative Learner</span>
+                        <span class="dot"></span>
+                        <span>Future Professional</span>
+                    </div>
+                    <p class="hero-description">
+                        A passionate and driven student currently in 8th grade with a curiosity for technology, creativity, and innovation. I believe in learning by doing and am committed to building skills that shape the future. Always exploring, always growing.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn-primary">View My Work ?</a>
+                        <a href="#contact" class="btn-secondary">Get In Touch</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="8">0</div>
+                            <div class="stat-label">Current Grade</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="10">0</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="5">0</div>
+                            <div class="stat-label">Awards</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-border"></div>
+                        <div class="hero-image">
+                            <div class="hero-image-placeholder">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" stroke="currentColor" fill="none" stroke-width="0.8"/>
+                                </svg>
+                                <p>Your Photo</p>
+                            </div>
+                        </div>
+                        <div class="floating-badge">
+                            <div class="badge-icon">??</div>
+                            <div>
+                                <div class="badge-text">8th Grade</div>
+                                <div class="badge-sub">Student</div>
+                            </div>
+                        </div>
+                        <div class="floating-badge">
+                            <div class="badge-icon">??</div>
+                            <div>
+                                <div class="badge-text">Creative</div>
+                                <div class="badge-sub">Learner</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keep all your remaining sections exactly same -->
+    <!-- About -->
+    <!-- Skills -->
+    <!-- Projects -->
+    <!-- Contact -->
+    <!-- Footer -->
+    <!-- Back to top -->
+
+    <script src="js/script.js"></script>
+</body>
+</html>
